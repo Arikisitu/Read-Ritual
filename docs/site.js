@@ -8,7 +8,7 @@ const books = {
   },
   austen: {
     title: 'Pride and Prejudice', author: 'Jane Austen', year: 1813,
-    category: 'Romance', installments: 45,
+    category: 'Romance', installments: 44,
     description: 'Elizabeth Bennet and Mr Darcy misread each other in a world of manners, money, and marriage.',
   },
   shelley: {
