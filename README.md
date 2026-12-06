@@ -7,7 +7,7 @@
 <p align="center">Classic books, one day at a time.</p>
 
 <p align="center">
-  <a href="https://github.com/Arikisitu/Read-Ritual/releases/download/v1.1.0-beta.1/read-ritual.apk"><strong>Download Android APK</strong></a>
+  <a href="https://github.com/Arikisitu/Read-Ritual/releases/download/v1.1.1-beta.1/read-ritual.apk"><strong>Download Android APK</strong></a>
   · <a href="https://arikisitu.github.io/Read-Ritual/">Explore the bookshelf</a>
   · <a href="https://github.com/Arikisitu/Read-Ritual/releases">Release notes</a>
 </p>
@@ -34,13 +34,17 @@ Read Ritual turns classic books into short daily installments. Explore **51 comp
 
 Requires **Android 7.0 or later** and an up-to-date Android System WebView.
 
-1. Download [`read-ritual.apk`](https://github.com/Arikisitu/Read-Ritual/releases/download/v1.1.0-beta.1/read-ritual.apk) on your Android phone.
+1. Download [`read-ritual.apk`](https://github.com/Arikisitu/Read-Ritual/releases/download/v1.1.1-beta.1/read-ritual.apk) on your Android phone.
 2. Open the APK from **Downloads**.
 3. If Android asks, allow installs from the browser or Files app you used. Tap **Install**.
 
 If you already installed the previous GitHub build, open the new APK and choose **Update** to keep your local data.
 
-The [beta release](https://github.com/Arikisitu/Read-Ritual/releases/tag/v1.1.0-beta.1) includes the signed APK and its [SHA-256 checksum](https://github.com/Arikisitu/Read-Ritual/releases/download/v1.1.0-beta.1/SHA256SUMS.txt).
+The [beta release](https://github.com/Arikisitu/Read-Ritual/releases/tag/v1.1.1-beta.1) includes the signed APK and its [SHA-256 checksum](https://github.com/Arikisitu/Read-Ritual/releases/download/v1.1.1-beta.1/SHA256SUMS.txt).
+
+## If the app closes on an older phone
+
+Install the current beta as an update. In Google Play, update **Android System WebView** and **Chrome** if updates are available, then reopen Read Ritual.
 
 ## Privacy and book editions
 
